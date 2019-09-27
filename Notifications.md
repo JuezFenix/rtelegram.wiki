@@ -38,4 +38,4 @@ If all goes according to plan, you should get notified upon torrent addiction wi
 
 ## Timestamp
 
-You can activate or deactivate a timestamp for notification message ussing the flag `-TimeStamp="yes"` on the rtelegram command.
+You can activate or deactivate a timestamp for notification message adding or removing the flag `-TimeStamp="yes"` on the rtelegram command.
