@@ -35,3 +35,7 @@ make sure to change `/path/to/added.log` to something real, and restart rTorrent
 
 Now start `rtelegram` with `-added-torrents-logfile=/path/to/added.log`.
 If all goes according to plan, you should get notified upon torrent addiction with `Added: NameOfTheTorrent`.
+
+## Timestamp
+
+You can activate or deactivate a timestamp for notification message ussing the flag `-TimeStamp="yes"` on the rtelegram command.
